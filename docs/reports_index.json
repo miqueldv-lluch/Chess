@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-23",
+    "file": "report_2026-11-23.html",
+    "avg_accuracy": 87.1,
+    "total_blunders": 166,
+    "win": 54,
+    "loss": 42,
+    "draw": 1
+  },
+  {
     "date": "2026-11-16",
     "file": "report_2026-11-16.html",
     "avg_accuracy": 86.8,
