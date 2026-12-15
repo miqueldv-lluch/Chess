@@ -1,11 +1,11 @@
 {
-  "avg_accuracy": 87.1,
-  "total_blunders": 312,
+  "avg_accuracy": 87.4,
+  "total_blunders": 197,
   "results": {
-    "win": 77,
-    "loss": 74,
-    "draw": 8
+    "win": 54,
+    "loss": 51,
+    "draw": 6
   },
-  "n_games": 159,
-  "report_file": "docs/reports/report_2026-12-07.html"
+  "n_games": 111,
+  "report_file": "docs/reports/report_2026-12-15.html"
 }
